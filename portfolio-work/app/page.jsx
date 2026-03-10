@@ -50,16 +50,16 @@ export default function Home() {
 
             <div className="stats" aria-label="Chiffres clés">
               <div className="stat">
-                <div className="n">13</div>
-                <div className="l">sites web livrés</div>
+                <div className="n">25</div>
+                <div className="l">sites web créés</div>
               </div>
               <div className="stat">
                 <div className="n">3</div>
                 <div className="l">IA créées</div>
               </div>
               <div className="stat">
-                <div className="n">2</div>
-                <div className="l">apps publiées</div>
+                <div className="n">5</div>
+                <div className="l">apps créées</div>
               </div>
             </div>
           </section>
