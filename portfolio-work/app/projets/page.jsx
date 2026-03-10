@@ -17,7 +17,7 @@ const PROJECTS = [
     year: "2025",
     tags: ["site internet", "culture"],
     cover: "/projects/icp.png",
-    poster: "/projects/icp.png",
+    poster: "/projects/icp-poster.webp",
   },
   {
     slug: "fly-future-champions",
@@ -52,8 +52,8 @@ const PROJECTS = [
   {
     slug: "u-barber",
     title: "U-Barber",
-    desc: "Site internet — Barbershop",
-    kind: "Site internet",
+    desc: "Application mobile — Barbershop",
+    kind: "Application mobile",
     year: "2025",
     tags: ["site internet", "beaute"],
     cover: "/projects/u-barber.png",
@@ -71,8 +71,8 @@ const PROJECTS = [
   },
   {
     slug: "onexone-arena",
-    title: "1v1 Arena",
-    desc: "Site internet — Plateforme gaming & esport",
+    title: "One x One Arena",
+    desc: "Site internet — Tournoi de 1 contre 1 basket",
     kind: "Site internet",
     year: "2025",
     tags: ["site internet", "culture"],
