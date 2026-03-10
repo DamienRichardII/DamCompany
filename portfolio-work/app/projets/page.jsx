@@ -16,8 +16,8 @@ const PROJECTS = [
     kind: "Site internet",
     year: "2025",
     tags: ["site internet", "culture"],
-    cover: "/projects/icp-teaser.mp4",
-    poster: "/projects/icp-poster.webp",
+    cover: "/projects/icp.png",
+    poster: "/projects/icp.png",
   },
   {
     slug: "fly-future-champions",
