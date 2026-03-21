@@ -4,10 +4,10 @@ import { useEffect, useRef } from 'react';
 import Image from 'next/image';
 
 const PROJECTS = [
-  { slug: 'fly-future-champions', title: 'Fly Future Champions', meta: 'Site web — 2025', kind: 'Site internet', cover: '/projects/fly-future-champions.png' },
-  { slug: 'divan-grill', title: 'Divan Grill', meta: 'Site web — 2025', kind: 'Site internet', cover: '/projects/divan-grill.png' },
-  { slug: 'u-barber', title: 'U-Barber', meta: 'Site web — 2025', kind: 'Site internet', cover: '/projects/u-barber.png' },
-  { slug: 'ma1', title: 'MA1', meta: 'IA — 2024', kind: 'IA', cover: '/projects/ma1.png' },
+  { slug: 'miyouna-ai-family', title: 'Miyouna AI Family', meta: 'IA — 2026', kind: 'IA', cover: '/projects/miyouna-ai-family.png' },
+  { slug: 'ma1', title: 'MA1', meta: 'IA — 2026', kind: 'IA', cover: '/projects/ma1-v2.png' },
+  { slug: 'divan-grill', title: 'Divan Grill', meta: 'Site web — 2026', kind: 'Site internet', cover: '/projects/divan-grill.png' },
+  { slug: 'icp', title: 'ICP', meta: 'Site web — 2026', kind: 'Site internet', cover: '/projects/icp.png' },
 ];
 
 export default function ProjectsSection() {
@@ -16,13 +16,8 @@ export default function ProjectsSection() {
   useEffect(() => {
     const el = rootRef.current;
     if (!el) return;
-
     const io = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((e) => {
-          if (e.isIntersecting) el.classList.add('is-visible');
-        });
-      },
+      (entries) => { entries.forEach((e) => { if (e.isIntersecting) el.classList.add('is-visible'); }); },
       { threshold: 0.18 }
     );
     io.observe(el);
@@ -35,17 +30,13 @@ export default function ProjectsSection() {
         <div className="sectionRule">
           <span className="sectionNo">03</span>
           <span className="sectionMid">// PROJETS</span>
-          <span className="sectionYear">2025</span>
+          <span className="sectionYear">2026</span>
         </div>
-
         <h2 className="projectsTitle">Mes projets récents</h2>
-        <p className="projectsLead">
-          IA, sites web et produits digitaux — sélection de réalisations.
-        </p>
-
+        <p className="projectsLead">IA, sites web et produits digitaux — sélection de réalisations.</p>
         <div className="projectsGrid" role="list">
           {PROJECTS.map((p) => (
-            <a key={p.slug} className="projectCard" href="/projets" role="listitem" aria-label={p.title}>
+            <a key={p.slug} className="projectCard" href={`/projets/${p.slug}`} role="listitem" aria-label={p.title}>
               <div className="projectMedia">
                 <Image src={p.cover} alt={`Aperçu ${p.title}`} fill sizes="(max-width: 900px) 100vw, 520px" className="projectImg" />
               </div>
@@ -59,12 +50,8 @@ export default function ProjectsSection() {
             </a>
           ))}
         </div>
-
         <div className="projectsCtaRow">
-          <a className="cta primary" href="/projets">
-            Mon portfolio
-            <span className="arrow" aria-hidden="true">→</span>
-          </a>
+          <a className="cta primary" href="/projets">Mon portfolio <span aria-hidden="true">→</span></a>
         </div>
       </div>
     </section>
