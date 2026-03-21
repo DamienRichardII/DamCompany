@@ -16,7 +16,7 @@ const PROJECTS = [
     kind: "Site internet",
     year: "2025",
     tags: ["site internet", "culture"],
-    cover: "/projects/icp.png",
+    cover: "/projects/icp-teaser.mp4",
     poster: "/projects/icp-poster.webp",
   },
   {
@@ -31,7 +31,6 @@ const PROJECTS = [
   },
   {
     slug: "nad-motivation",
-    comingSoon: true,
     title: "NAD Motivation",
     desc: "Site internet — Coach & motivation",
     kind: "Site internet",
@@ -42,7 +41,6 @@ const PROJECTS = [
   },
   {
     slug: "talia-concept",
-    comingSoon: true,
     title: "Talia Concept",
     desc: "Site internet — Concept créatif",
     kind: "Site internet",
@@ -53,10 +51,9 @@ const PROJECTS = [
   },
   {
     slug: "u-barber",
-    comingSoon: true,
     title: "U-Barber",
-    desc: "Application mobile — Barbershop",
-    kind: "Application mobile",
+    desc: "Site internet — Barbershop",
+    kind: "Site internet",
     year: "2025",
     tags: ["site internet", "beaute"],
     cover: "/projects/u-barber.png",
@@ -74,8 +71,8 @@ const PROJECTS = [
   },
   {
     slug: "onexone-arena",
-    title: "One x One Arena",
-    desc: "Site internet — Tournoi de 1 contre 1 basket",
+    title: "1v1 Arena",
+    desc: "Site internet — Plateforme gaming & esport",
     kind: "Site internet",
     year: "2025",
     tags: ["site internet", "culture"],
@@ -102,7 +99,6 @@ const PROJECTS = [
   },
   {
     slug: "amel-event-paris",
-    comingSoon: true,
     title: "AmelEventParis",
     desc: "Site internet — Agence événementiel mariage",
     kind: "Site internet",
@@ -112,7 +108,6 @@ const PROJECTS = [
   },
   {
     slug: "amely-paris",
-    comingSoon: true,
     title: "Amely Paris",
     desc: "Site internet — Brunch / mariage / événement",
     kind: "Site internet",
@@ -122,9 +117,8 @@ const PROJECTS = [
   },
   {
     slug: "kingbrel",
-    comingSoon: true,
     title: "Kingbrel",
-    desc: "Site internet — Salon de coiffure",
+    desc: "Site internet — Artiste musical",
     kind: "Site internet",
     year: "2025",
     tags: ["site internet", "culture"],
@@ -145,7 +139,6 @@ const PROJECTS = [
 const FILTERS = [
   { id: "all", label: "Tous" },
   { id: "site internet", label: "Site internet" },
-  { id: "application mobile", label: "Application mobile" },
   { id: "ia", label: "IA" },
   { id: "portfolio", label: "Portfolio" },
   { id: "sport", label: "Sport" },
@@ -230,21 +223,7 @@ export default function ProjetsPage() {
                   aria-label={`${p.title} — ${p.desc}`}
                   style={{ "--d": `${0.06 + idx * 0.06}s` }}
                 >
-                  <div className="portfolioMedia" style={{ position: "relative" }}>
-                    {p.comingSoon && (
-                      <div style={{
-                        position: "absolute", inset: 0, zIndex: 10,
-                        display: "flex", alignItems: "center", justifyContent: "center",
-                        background: "rgba(20,20,20,0.52)", backdropFilter: "blur(5px)",
-                        borderRadius: 14,
-                      }}>
-                        <span style={{
-                          color: "#f5f0e8", fontSize: "0.85rem", fontWeight: 700,
-                          letterSpacing: "0.15em", textTransform: "uppercase",
-                          border: "1.5px solid #f5f0e8", padding: "7px 22px", borderRadius: 999,
-                        }}>À venir</span>
-                      </div>
-                    )}
+                  <div className="portfolioMedia">
                     {p.cover.endsWith(".mp4") ? (
                       <video
                         className="portfolioVideo"
